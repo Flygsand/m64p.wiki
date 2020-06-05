@@ -1,5 +1,8 @@
 Here you can find some netplay tips.
 
+## Finding games to play
+You can join the #netplay Discord64 channel here: https://discord.gg/B5svWhR . This channel is for netplay discussion, there is also a bot that will announce new rooms when they are created.
+
 ## Controller
 You should test your controller in single player/local mode before trying netplay. Make sure your controller works as expected for a single player game.
 
