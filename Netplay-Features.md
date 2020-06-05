@@ -6,5 +6,5 @@
 * Verifies ROM and emulator version to make sure each player is using the same setup
 * Supports raw input (Raphnet plugin)
 * Dynamic buffering, you do not need to set a buffer size
-* Independant per-player input latency. Playing against someone with a high ping will not increase your input latency
+* Independent per-player input latency. Playing against someone with a high ping will not increase your input latency
 * Server can be run on a LAN
