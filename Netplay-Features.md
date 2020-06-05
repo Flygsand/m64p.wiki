@@ -7,3 +7,4 @@
 * Supports raw input (Raphnet plugin)
 * Dynamic buffering, you do not need to set a buffer size
 * Independant per-player input latency. Playing against someone with a high ping will not increase your input latency
+* Server can be run on a LAN
