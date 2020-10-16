@@ -13,3 +13,6 @@ Servers are located in Oregon, Virginia, Paris, and Brazil. Try to play on the s
 ## Game specific tips
 ### Mario Tennis
 Mario Tennis may desync if everyone is not using the same OS (if there is a mix of Windows and Linux).
+
+## Quality of Service
+Check out the [QoS Guide](https://github.com/loganmc10/m64p/wiki/Quality-of-Service) for instructions on how to set up packet prioritization.
