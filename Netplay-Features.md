@@ -1,6 +1,6 @@
 * Save file sync
 * Emulator settings sync
-* Low bandwidth usage (does not send savestate data)
+* Low bandwidth usage (does not send savestate data or graphics)
 * Server based (no need to port forward)
 * Should work with any N64 game
 * Verifies ROM and emulator version to make sure each player is using the same setup
