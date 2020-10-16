@@ -24,7 +24,7 @@ The following guide will show you how to enable QoS for m64p netplay on Windows:
 
 ![](https://user-images.githubusercontent.com/848146/96303132-263e9700-0fb7-11eb-98a9-ae7e5332a57e.png)
 
-### 6. Change the protocol to UDP. Click Next. Your policy will be created
+### 6. Change the protocol to UDP. Click Finish. Your policy will be created
 
 ![](https://user-images.githubusercontent.com/848146/96303179-38b8d080-0fb7-11eb-8a9e-b13a64668f26.png)
 
