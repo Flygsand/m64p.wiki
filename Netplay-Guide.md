@@ -8,7 +8,7 @@ You should test your controller in single player/local mode before trying netpla
 Vsync must be disabled for netplay to work properly. Sharing the game window in Discord seems to enabled Vsync. When Vsync is enabled, the game cannot fast forward when needed. This issue will cause extreme input lag.
 
 ## Server locations
-Servers are located in Oregon, Virginia, and Paris. Try to play on the server that is closest to you. With your support at https://www.patreon.com/m64p we can launch servers in even more locations.
+Servers are located in Oregon, Virginia, Paris, and Brazil. Try to play on the server that is closest to you. With your support at https://www.patreon.com/m64p we can launch servers in even more locations.
 
 ## Game specific tips
 ### Mario Tennis
