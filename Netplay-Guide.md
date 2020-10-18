@@ -4,9 +4,6 @@ You can join the #netplay Discord64 channel here: https://discord.gg/B5svWhR . T
 ## Controller
 You should test your controller in single player/local mode before trying netplay. Make sure your controller works as expected for a single player game.
 
-## Discord screen sharing / Vsync
-Vsync must be disabled for netplay to work properly. Sharing the game window in Discord seems to enable Vsync. When Vsync is enabled, the game cannot fast forward when needed. This issue will cause extreme input lag.
-
 ## Server locations
 Servers are located in Oregon, Virginia, Paris, and Brazil. Try to play on the server that is closest to you. With your support at https://www.patreon.com/m64p we can launch servers in even more locations.
 
