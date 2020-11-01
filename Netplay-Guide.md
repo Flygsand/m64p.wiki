@@ -12,9 +12,9 @@ Servers are located in Oregon, Virginia, Paris, and Brazil. Try to play on the s
 
 ## Game specific tips
 ### Mario Tennis
-Mario Tennis may desync if everyone is not using the same OS (if there is a mix of Windows and Linux).
+Mario Tennis may desync if everyone is not using the same OS (if there is a mix of Windows and Linux). Playing in LLE may fix this issue.
 ### Perfect Dark
-Perfect Dark will most likely desync. This issue hasn't been fixed yet. GoldenEye works fine if you are looking for a similar game.
+Perfect Dark will most likely desync. This issue hasn't been fixed yet. GoldenEye works fine if you are looking for a similar game. Playing in LLE may fix this issue.
 
 ## Quality of Service
 Check out the [QoS Guide](https://github.com/loganmc10/m64p/wiki/Quality-of-Service) for instructions on how to set up packet prioritization.
