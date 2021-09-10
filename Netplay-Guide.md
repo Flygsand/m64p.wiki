@@ -1,5 +1,5 @@
 ## Finding games to play
-You can join the #netplay Discord64 channel here: https://discord.gg/B5svWhR . This channel is for netplay discussion, there is also a bot that will announce new rooms when they are created.
+You can join the #netplay Discord channel here: https://discord.gg/tsR3RtYynZ  . This channel is for netplay discussion, there is also a bot that will announce new rooms when they are created.
 
 ## Syncing saves and settings
 Save files and settings are synced from the player that creates the room (their save files and settings will be used for everyone).
