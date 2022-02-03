@@ -11,4 +11,4 @@ m64p netplay manages input latency differently than legacy N64 netplay technolog
 No specific measurements have been done, but m64p netplay only sends key input data, not savestates or graphics, so bandwidth usage will be very low.
 
 ## Can the server run in a LAN?
-Yes, the server is open source, available here: https://github.com/loganmc10/m64p-netplay-server . When the server is running on a LAN, clients on the same LAN will be able to auto discover it (similar to how a Chromecast works). The server will show up in the server browser on each client automatically.
+Yes, the server is open source, available here: https://github.com/m64p/m64p-netplay-server . When the server is running on a LAN, clients on the same LAN will be able to auto discover it (similar to how a Chromecast works). The server will show up in the server browser on each client automatically.
