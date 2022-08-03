@@ -84,4 +84,4 @@ Have you updated the drivers for your GPU?
 
 **I really recommend using DDU for clean driver installs.**
 
-Get DDU here: [DDU Download](https://www.guru3d.com/files-details/display-driver-uninstaller-download.html)
+* [DDU Download](https://www.guru3d.com/files-details/display-driver-uninstaller-download.html)
