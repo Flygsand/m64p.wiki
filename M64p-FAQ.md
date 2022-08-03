@@ -80,3 +80,7 @@ Have you updated the drivers for your GPU?
 For AMD: [AMD Drivers](https://www.amd.com/en/support)
 
 For Nvidia: [Nvidia Drivers](https://www.nvidia.co.uk/Download/index.aspx?lang=en-uk)
+
+**I really recommend using DDU for clean driver installs.**
+
+Get DDU here: [DDU Download](https://www.guru3d.com/files-details/display-driver-uninstaller-download.html)
