@@ -65,4 +65,18 @@ There are other emulators that can do this.
 
 Retroarch is not m64p and as such has different system requirements.
 
-Make sure you meet the minimum requirements outlined in #1.
+Make sure you meet the minimum requirements outlined in #1 and also complete the steps in #11.
+
+
+### 11. It still won't open. Help!
+
+Have you updated the drivers for your GPU?
+
+**Do not use Windows Update for your video drivers!**
+
+**Windows Update nearly always selects the wrong type of driver or installs a really old version, always get them from your chipset manufacturer.**
+
+
+For AMD: [AMD Drivers](https://www.amd.com/en/support)
+
+For Nvidia: [Nvidia Drivers](https://www.nvidia.co.uk/Download/index.aspx?lang=en-uk)
