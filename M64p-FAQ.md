@@ -78,9 +78,9 @@ Have you updated the drivers for your GPU?
 **Windows Update nearly always selects the wrong type of driver or installs a really old version, always get them from your chipset manufacturer.**
 
 
-* For AMD: [AMD Drivers](https://www.amd.com/en/support)
+* [AMD Drivers](https://www.amd.com/en/support)
 
-* For Nvidia: [Nvidia Drivers](https://www.nvidia.co.uk/Download/index.aspx?lang=en-uk)
+* [Nvidia Drivers](https://www.nvidia.co.uk/Download/index.aspx?lang=en-uk)
 
 **I really recommend using DDU for clean driver installs.**
 
