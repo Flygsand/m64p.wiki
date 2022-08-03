@@ -42,9 +42,9 @@ We can't help you with that as downloading roms for games you don't own is illeg
 ### 7. I have an issue with mupen64plus or mupen64 fz can you fix?
 These emulators are not m64p, you will have to get in touch with their maintainers.
 
-For Mupen64Plus: https://github.com/mupen64plus
+* [Mupen64PLus](https://github.com/mupen64plus)
 
-For the Android version: https://github.com/mupen64plus-ae/mupen64plus-ae
+* [Mupen64FZ Android](https://github.com/mupen64plus-ae/mupen64plus-ae)
 
 
 ### 8. I'm getting stuttering in-game.
