@@ -72,14 +72,15 @@ Make sure you meet the minimum requirements outlined in #1 and also complete the
 
 Have you updated the drivers for your GPU?
 
+
 **Do not use Windows Update for your video drivers!**
 
 **Windows Update nearly always selects the wrong type of driver or installs a really old version, always get them from your chipset manufacturer.**
 
 
-For AMD: [AMD Drivers](https://www.amd.com/en/support)
+* For AMD: [AMD Drivers](https://www.amd.com/en/support)
 
-For Nvidia: [Nvidia Drivers](https://www.nvidia.co.uk/Download/index.aspx?lang=en-uk)
+* For Nvidia: [Nvidia Drivers](https://www.nvidia.co.uk/Download/index.aspx?lang=en-uk)
 
 **I really recommend using DDU for clean driver installs.**
 
