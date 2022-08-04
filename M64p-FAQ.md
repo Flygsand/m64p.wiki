@@ -5,7 +5,7 @@
 
 The only main requirements are:
 * A GPU that can support Vulkan 1.1 or higher
-* A CPU that is capable of x86-64-v3 instuction flags (Haswell or better).
+* A CPU that is capable of x86-64-v3 instruction flags (Haswell or better).
 
 **It is not recommended to use integrated GPUs like Intel.**
 
@@ -13,7 +13,7 @@ The only main requirements are:
 ### 2. How can I use cheats?
 
 You can't. There is no cheat interface available with M64p.
-You would have to patch the rom for cheats yourself, google how to do this.
+You would have to patch the ROM for cheats yourself, google how to do this.
 
 
 ### 3. Can you add feature <xyz>?
@@ -25,7 +25,7 @@ No, sorry it takes a lot of time. You are welcome to add the feature yourself.
 
 No, M64p only supports Parallel.
 
-There is an older build from May 2021 that uses Glide64 but you'll be missing out on the latest features including bugfixes and optimisations.
+There is an older build from May 2021 that uses Glide64 but you'll be missing out on the latest features including bugfixes and optimizations.
 
 
 ### 5. What does m64p support?
@@ -36,10 +36,10 @@ Also has support for Netplay and Save states.
 
 ### 6. Where can I get ROMs?
 
-We can't help you with that as downloading roms for games you don't own is illegal.
+We can't help you with that as downloading ROMs for games you don't own is illegal.
 
 
-### 7. I have an issue with mupen64plus or mupen64 fz can you fix?
+### 7. I have an issue with mupen64plus or mupen64 fz can you fix it?
 These emulators are not m64p, you will have to get in touch with their maintainers.
 
 * [Mupen64PLus](https://github.com/mupen64plus)
@@ -51,7 +51,7 @@ These emulators are not m64p, you will have to get in touch with their maintaine
 
 Stuttering could be how the game was on original n64 hardware, these days we notice 'stutter' more because we are used to 60fps.
 
-If you're absolutely sure its the emulator then open a ticket on the github page: https://github.com/m64p/m64p/issues
+If you're absolutely sure its the emulator then open a ticket on the GitHub page: https://github.com/m64p/m64p/issues
 
 
 ### 9. Is it possible to add custom HD Textures?
