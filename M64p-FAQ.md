@@ -56,9 +56,9 @@ If you're absolutely sure its the emulator then open a ticket on the github page
 
 ### 9. Is it possible to add custom HD Textures?
 
-Sorry, m64p cannot do this. You are welcome to add the feature yourself.
+Sorry, m64p cannot do this. Parallel-RDP (responsible for graphics) is a low-level graphics emulator that is not capable of recognizing HD textures.
 
-There are other emulators that can do this.
+Other N64 emulators can do this if they use an HD texture-capable graphics plugin.
 
 
 ### 10. This emulator won't open, it works fine on Retroarch.
